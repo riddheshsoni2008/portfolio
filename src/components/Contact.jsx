@@ -49,7 +49,7 @@ export default function Contact() {
     <section id="contact" className="section">
       <div className="container-page">
         <SectionHeader
-          number="06"
+          number="07"
           label="Contact"
           title="Let's build something."
           subtitle="Have a role, a project or a question? Send a message and I'll reply by email."
